@@ -16,7 +16,8 @@ class ScenarioTest {
 
     @get:Rule
     val activityScenarioRule = ActivityScenarioRule(MainActivity::class.java)
-s
+
+
     /**
      * QG-01 TestCase number 1
      */
